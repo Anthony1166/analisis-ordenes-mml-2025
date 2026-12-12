@@ -1,0 +1,15 @@
+# Datos originales
+/2025/
+
+# Copia intermedia y respaldos
+/MML_2025_Para_PowerBI.xlsx
+/Dashboard_MML - copia.xlsm
+/Respaldo_*.xlsm
+
+# Temporales
+~$*
+*.tmp
+*.bak
+Thumbs.db
+.DS_Store
+/.pbi/
